@@ -18,6 +18,9 @@ Codex Work Watch 监测产品状态的实际变化，不汇集日常资讯。
 
 默认保持安静，只有证据达到预设门槛时才发出通知。
 
+P0 人员信号源分工：**Tibo** 主要负责 Reset/额度官方信号；**Andrew Ambrosino** 补充 Codex/ChatGPT Desktop 与 Space 的产品执行、缺陷认领和正式交付。两人动态分别检查 Posts/Replies 和回复上下文；玩笑、反问及按钮暗示不等于 Reset。无实质新阶段时严格输出 `SKIP`。
+
+
 ## 设计原则
 
 1. 来源优先级：官方来源 > 维护者 > Issue 证据 > 社区报告。
