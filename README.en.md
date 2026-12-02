@@ -18,6 +18,8 @@ The workflow focuses on:
 
 The default behavior is silent. Notifications are generated only when evidence reaches predefined thresholds.
 
+P0 individual sources have distinct roles: **Tibo** is the primary source for official reset and quota signals; **Andrew Ambrosino** adds Codex/ChatGPT Desktop and Space product execution, bug ownership, and shipped fixes. Check each person's Posts and Replies, including the surrounding reply context. Jokes, rhetorical questions, and button hints do not establish a reset. If there is no substantive new stage, output `SKIP` exactly.
+
 ## Design principles
 
 1. Official sources > maintainers > issue evidence > community reports.
